@@ -1,11 +1,12 @@
 Welcome to the cmb2_frontend wiki!
 
-Take a look [CMB2](http://cmb2.io/api/package-CMB2.html) Documentaion
+Take a look [CMB2 Documentaion](http://cmb2.io/api/package-CMB2.html) and [USES](https://github.com/WebDevStudios/CMB2/wiki)
 
-Short description of the function which I use in my code
+**Short description of the function which I use in my code**
 
-`Prop` - public mixed
+`Prop` - public mixed - Get metabox property and optionally set a fallback
 	
 `prop( string $property, mixed $fallback = null  )`
 
-Get metabox property and optionally set a fallback
+**[cmb2_get_metabox_form](http://cmb2.io/api/function-cmb2_get_metabox_form.html)**
+
