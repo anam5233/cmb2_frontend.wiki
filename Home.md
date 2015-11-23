@@ -10,3 +10,5 @@ Take a look [CMB2 Documentaion](http://cmb2.io/api/package-CMB2.html) and [USES]
 
 **[cmb2_get_metabox_form](http://cmb2.io/api/function-cmb2_get_metabox_form.html)**
 
+**[cmb2_get_metabox](http://cmb2.io/api/function-cmb2_get_metabox.html)**
+
